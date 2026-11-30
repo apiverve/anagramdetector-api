@@ -1,6 +1,6 @@
 # Anagram Detector API
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/anagramdetector.svg)](https://www.npmjs.com/package/@apiverve/anagramdetector)
 
@@ -60,7 +60,9 @@ var query = {
   text1: "listen",
   text2: "silent",
   ignorecase: true,
-  ignorespaces: true
+  ignorespaces: true,
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 api.execute(query, function (error, data) {
@@ -83,7 +85,9 @@ var query = {
   text1: "listen",
   text2: "silent",
   ignorecase: true,
-  ignorespaces: true
+  ignorespaces: true,
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 api.execute(query)
@@ -107,7 +111,9 @@ async function makeRequest() {
   text1: "listen",
   text2: "silent",
   ignorecase: true,
-  ignorespaces: true
+  ignorespaces: true,
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
     try {

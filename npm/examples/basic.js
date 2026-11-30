@@ -18,7 +18,9 @@ var query = {
   text1: "listen",
   text2: "silent",
   ignorecase: true,
-  ignorespaces: true
+  ignorespaces: true,
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 // Make the API request using callback

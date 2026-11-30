@@ -30,7 +30,7 @@ class anagramdetectorWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/anagramdetector';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"text1":{"type":"string","required":true},"text2":{"type":"string","required":true},"ignorecase":{"type":"boolean","required":false,"default":true},"ignorespaces":{"type":"boolean","required":false,"default":true}};
+        this.validationRules = {"text1":{"type":"string","required":true},"text2":{"type":"string","required":true},"ignorecase":{"type":"boolean","required":false,"default":true},"ignorespaces":{"type":"boolean","required":false,"default":true},"ignorepunctuation":{"type":"boolean","required":false,"default":true},"ignoreaccents":{"type":"boolean","required":false,"default":true}};
     }
 
     /**
