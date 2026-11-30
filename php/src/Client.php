@@ -15,7 +15,7 @@ use APIVerve\Anagramdetector\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['text1' => 'listen', 'text2' => 'silent', 'ignorecase' => true, 'ignorespaces' => true]);
+ * $response = $client->execute(['text1' => 'listen', 'text2' => 'silent', 'ignorecase' => true, 'ignorespaces' => true, 'ignorepunctuation' => true, 'ignoreaccents' => true]);
  * print_r($response);
  * ```
  *
@@ -37,7 +37,9 @@ class Client
         'text1' => ['type' => 'string', 'required' => true],
         'text2' => ['type' => 'string', 'required' => true],
         'ignorecase' => ['type' => 'boolean', 'required' => false],
-        'ignorespaces' => ['type' => 'boolean', 'required' => false]
+        'ignorespaces' => ['type' => 'boolean', 'required' => false],
+        'ignorepunctuation' => ['type' => 'boolean', 'required' => false],
+        'ignoreaccents' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**

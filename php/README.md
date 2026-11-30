@@ -1,6 +1,6 @@
 # Anagram Detector API - PHP Package
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 ## Installation
 
@@ -31,7 +31,9 @@ $response = $client->execute([
     'text1' => 'listen',
     'text2' => 'silent',
     'ignorecase' => true,
-    'ignorespaces' => true
+    'ignorespaces' => true,
+    'ignorepunctuation' => true,
+    'ignoreaccents' => true
 ]);
 
 // Print the response
@@ -47,7 +49,7 @@ use APIVerve\Anagramdetector\Exceptions\APIException;
 use APIVerve\Anagramdetector\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['text1' => 'listen', 'text2' => 'silent', 'ignorecase' => true, 'ignorespaces' => true]);
+    $response = $client->execute(['text1' => 'listen', 'text2' => 'silent', 'ignorecase' => true, 'ignorespaces' => true, 'ignorepunctuation' => true, 'ignoreaccents' => true]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
