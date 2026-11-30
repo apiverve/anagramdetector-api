@@ -70,7 +70,9 @@ namespace APIVerve.API.AnagramDetector
             { "text1", new ValidationRule { Type = "string", Required = true } },
             { "text2", new ValidationRule { Type = "string", Required = true } },
             { "ignorecase", new ValidationRule { Type = "boolean", Required = false } },
-            { "ignorespaces", new ValidationRule { Type = "boolean", Required = false } }
+            { "ignorespaces", new ValidationRule { Type = "boolean", Required = false } },
+            { "ignorepunctuation", new ValidationRule { Type = "boolean", Required = false } },
+            { "ignoreaccents", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>

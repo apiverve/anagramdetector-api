@@ -33,5 +33,17 @@ namespace APIVerve.API.AnagramDetector
         /// </summary>
         [JsonProperty("ignorespaces")]
         public bool? Ignorespaces { get; set; }
+
+        /// <summary>
+        /// Ignore punctuation and symbols when comparing, so Funeral! and Real fun. match (default: true)
+        /// </summary>
+        [JsonProperty("ignorepunctuation")]
+        public bool? Ignorepunctuation { get; set; }
+
+        /// <summary>
+        /// Ignore accents and other diacritics when comparing, so résumé matches resume (default: true)
+        /// </summary>
+        [JsonProperty("ignoreaccents")]
+        public bool? Ignoreaccents { get; set; }
     }
 }

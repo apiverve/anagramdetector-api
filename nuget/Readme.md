@@ -1,7 +1,7 @@
 Anagram Detector API
 ============
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.AnagramDetector.svg)](https://www.nuget.org/packages/APIVerve.API.AnagramDetector)
@@ -63,7 +63,9 @@ class Program
             Text1 = "listen",
             Text2 = "silent",
             Ignorecase = true,
-            Ignorespaces = true
+            Ignorespaces = true,
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         // Make the API call
@@ -130,7 +132,9 @@ public class Example
             Text1 = "listen",
             Text2 = "silent",
             Ignorecase = true,
-            Ignorespaces = true
+            Ignorespaces = true,
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -165,7 +169,9 @@ public class Example
             Text1 = "listen",
             Text2 = "silent",
             Ignorecase = true,
-            Ignorespaces = true
+            Ignorespaces = true,
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -205,7 +211,9 @@ public class Example
             Text1 = "listen",
             Text2 = "silent",
             Ignorecase = true,
-            Ignorespaces = true
+            Ignorespaces = true,
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         try
@@ -264,7 +272,9 @@ public class Example
             Text1 = "listen",
             Text2 = "silent",
             Ignorecase = true,
-            Ignorespaces = true
+            Ignorespaces = true,
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         try
@@ -308,7 +318,9 @@ var queryOptions = new AnagramDetectorQueryOptions {
     Text1 = "listen",
     Text2 = "silent",
     Ignorecase = true,
-    Ignorespaces = true
+    Ignorespaces = true,
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -337,7 +349,9 @@ var queryOptions = new AnagramDetectorQueryOptions {
     Text1 = "listen",
     Text2 = "silent",
     Ignorecase = true,
-    Ignorespaces = true
+    Ignorespaces = true,
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -358,7 +372,9 @@ var queryOptions = new AnagramDetectorQueryOptions {
     Text1 = "listen",
     Text2 = "silent",
     Ignorecase = true,
-    Ignorespaces = true
+    Ignorespaces = true,
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -373,7 +389,9 @@ var queryOptions = new AnagramDetectorQueryOptions {
     Text1 = "listen",
     Text2 = "silent",
     Ignorecase = true,
-    Ignorespaces = true
+    Ignorespaces = true,
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 using (var apiClient = new AnagramDetectorAPIClient("[YOUR_API_KEY]"))
