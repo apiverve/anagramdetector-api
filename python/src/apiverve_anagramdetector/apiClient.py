@@ -27,7 +27,9 @@ class AnagramdetectorAPIClient:
         "text1": {"type": "string", "required": True},
         "text2": {"type": "string", "required": True},
         "ignorecase": {"type": "boolean", "required": False, "default": True},
-        "ignorespaces": {"type": "boolean", "required": False, "default": True}
+        "ignorespaces": {"type": "boolean", "required": False, "default": True},
+        "ignorepunctuation": {"type": "boolean", "required": False, "default": True},
+        "ignoreaccents": {"type": "boolean", "required": False, "default": True}
     }
 
     # Format validation patterns
