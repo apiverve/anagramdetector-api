@@ -1,6 +1,6 @@
 # Anagram Detector API - Ruby Gem
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 ## Installation
 
@@ -39,7 +39,9 @@ response = client.execute({
   text1: "listen",
   text2: "silent",
   ignorecase: true,
-  ignorespaces: true
+  ignorespaces: true,
+  ignorepunctuation: true,
+  ignoreaccents: true
 })
 
 # Print the response
@@ -51,7 +53,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ text1: "listen", text2: "silent", ignorecase: true, ignorespaces: true })
+  response = client.execute({ text1: "listen", text2: "silent", ignorecase: true, ignorespaces: true, ignorepunctuation: true, ignoreaccents: true })
   puts response["data"]
 rescue APIVerve::Anagramdetector::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

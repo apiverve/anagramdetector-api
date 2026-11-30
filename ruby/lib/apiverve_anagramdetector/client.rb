@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Anagramdetector::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ text1: "listen", text2: "silent", ignorecase: true, ignorespaces: true })
+    #   response = client.execute({ text1: "listen", text2: "silent", ignorecase: true, ignorespaces: true, ignorepunctuation: true, ignoreaccents: true })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/anagramdetector?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'text1' => { type: 'string', required: true }, 'text2' => { type: 'string', required: true }, 'ignorecase' => { type: 'boolean', required: false }, 'ignorespaces' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'text1' => { type: 'string', required: true }, 'text2' => { type: 'string', required: true }, 'ignorecase' => { type: 'boolean', required: false }, 'ignorespaces' => { type: 'boolean', required: false }, 'ignorepunctuation' => { type: 'boolean', required: false }, 'ignoreaccents' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
