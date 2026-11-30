@@ -53,6 +53,8 @@ final _formatPatterns = {
 /// * [text2] (required) - The second text to compare
 /// * [ignorecase] - Ignore case when comparing (default: true)
 /// * [ignorespaces] - Ignore spaces when comparing (default: true)
+/// * [ignorepunctuation] - Ignore punctuation and symbols when comparing, so Funeral! and Real fun. match (default: true)
+/// * [ignoreaccents] - Ignore accents and other diacritics when comparing, so résumé matches resume (default: true)
 class AnagramdetectorClient {
   final String apiKey;
   final String baseUrl;
@@ -64,6 +66,8 @@ class AnagramdetectorClient {
     'text2': ValidationRule(type: 'string', required: true),
     'ignorecase': ValidationRule(type: 'boolean', required: false),
     'ignorespaces': ValidationRule(type: 'boolean', required: false),
+    'ignorepunctuation': ValidationRule(type: 'boolean', required: false),
+    'ignoreaccents': ValidationRule(type: 'boolean', required: false),
   };
 
   AnagramdetectorClient(this.apiKey, {

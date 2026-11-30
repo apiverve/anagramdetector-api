@@ -99,12 +99,16 @@ class AnagramdetectorRequest {
   String text2;
   bool? ignorecase;
   bool? ignorespaces;
+  bool? ignorepunctuation;
+  bool? ignoreaccents;
 
   AnagramdetectorRequest({
     required this.text1,
     required this.text2,
     this.ignorecase,
     this.ignorespaces,
+    this.ignorepunctuation,
+    this.ignoreaccents,
   });
 
   Map<String, dynamic> toJson() => {
@@ -112,5 +116,7 @@ class AnagramdetectorRequest {
       'text2': text2,
       if (ignorecase != null) 'ignorecase': ignorecase,
       if (ignorespaces != null) 'ignorespaces': ignorespaces,
+      if (ignorepunctuation != null) 'ignorepunctuation': ignorepunctuation,
+      if (ignoreaccents != null) 'ignoreaccents': ignoreaccents,
     };
 }

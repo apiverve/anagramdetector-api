@@ -1,6 +1,6 @@
 # Anagram Detector API - Dart/Flutter Client
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_anagramdetector.svg)](https://pub.dev/packages/apiverve_anagramdetector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_anagramdetector: ^1.2.6
+  apiverve_anagramdetector: ^1.2.7
 ```
 
 Then run:
@@ -37,7 +37,9 @@ void main() async {
       'text1': 'listen',
       'text2': 'silent',
       'ignorecase': true,
-      'ignorespaces': true
+      'ignorespaces': true,
+      'ignorepunctuation': true,
+      'ignoreaccents': true
     });
 
     print('Status: ${response.status}');
