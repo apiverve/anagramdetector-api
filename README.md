@@ -1,6 +1,6 @@
 # [Anagram Detector API](https://apiverve.com/marketplace/anagramdetector?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case and spaces.
+Anagram Detector checks whether two words or phrases are anagrams of each other. Submit two strings to receive a true or false match verdict, cleaned comparison text, and character counts with options to ignore letter case, spaces, punctuation and accents.
 
 The Anagram Detector API provides a simple, reliable way to integrate anagram detector functionality into your applications. Built for developers who need production-ready anagram detector capabilities without the complexity of building from scratch.
 
@@ -34,7 +34,9 @@ async function callAnagramDetectorAPI() {
             text1: 'listen',
             text2: 'silent',
             ignorecase: true,
-            ignorespaces: true
+            ignorespaces: true,
+            ignorepunctuation: true,
+            ignoreaccents: true
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/anagramdetector?${params}`, {
@@ -57,7 +59,7 @@ callAnagramDetectorAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/anagramdetector?text1=listen&text2=silent&ignorecase=true&ignorespaces=true" \
+curl -X GET "https://api.apiverve.com/v1/anagramdetector?text1=listen&text2=silent&ignorecase=true&ignorespaces=true&ignorepunctuation=true&ignoreaccents=true" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
